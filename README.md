@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Francis Wentao 👋</h1>
+<h1 align="center">Hi, I'm Francis WenTao 👋</h1>
 
 <p align="center">
   <strong>AI × Media × Global Affairs</strong><br>
